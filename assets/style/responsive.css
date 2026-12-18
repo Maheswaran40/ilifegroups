@@ -1,0 +1,213 @@
+/* Reference responsive breakpoints: 640px, 700px, 768px, 1024px. */
+@media (width <= 700px) {
+  .ifs-stage {
+    --fw: 220px;
+    --fh: 300px;
+    --cw: clamp(110px, 36vw, 175px);
+    --gap: 14px;
+    height: 620px;
+  }
+  .ifs-open .ifs-folder {
+    transform: translate(-5%, -50%);
+  }
+  .ifs-open .ifs-card {
+    transform: translate(
+        calc(-50% + (var(--col) - 0.5) * (var(--cw) + var(--gap))),
+        calc(-50% + (var(--row) - 0.5) * (var(--ch) + var(--gap)))
+      )
+      rotate(var(--angle));
+  }
+  .ifs-cover-title {
+    font-size: 15px;
+  }
+  .ifs-cover-footer b {
+    font-size: 27px;
+  }
+  .ifs-open .ifs-clip {
+    transform: translateY(175px) rotate(20deg);
+  }
+}
+@media (width >= 640px) {
+  .sm\:left-0 {
+    left: 0px;
+  }
+  .sm\:right-0 {
+    right: 0px;
+  }
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
+  }
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+  }
+}
+@media (width >= 768px) {
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+  }
+  .md\:flex-row {
+    flex-direction: row;
+  }
+  .md\:p-8 {
+    padding: 2rem;
+  }
+  .md\:pb-24 {
+    padding-bottom: 6rem;
+  }
+  .md\:pt-40 {
+    padding-top: 10rem;
+  }
+  .md\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+  .md\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+  .md\:text-5xl {
+    font-size: 3rem;
+    line-height: 1;
+  }
+  .md\:leading-normal {
+    line-height: 1.5;
+  }
+}
+@media (width >= 1024px) {
+  .lg\:static {
+    position: static;
+  }
+  .lg\:mx-0 {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .lg\:block {
+    display: block;
+  }
+  .lg\:hidden {
+    display: none;
+  }
+  .lg\:max-h-none {
+    max-height: none;
+  }
+  .lg\:w-auto {
+    width: auto;
+  }
+  .lg\:max-w-none {
+    max-width: none;
+  }
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
+  }
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0px, 1fr));
+  }
+  .lg\:grid-cols-6 {
+    grid-template-columns: repeat(6, minmax(0px, 1fr));
+  }
+  .lg\:flex-row {
+    flex-direction: row;
+  }
+  .lg\:items-center {
+    align-items: center;
+  }
+  .lg\:overflow-visible {
+    overflow: visible;
+  }
+  .lg\:bg-transparent {
+    background-color: rgba(0, 0, 0, 0);
+  }
+  .lg\:p-0 {
+    padding: 0px;
+  }
+  .lg\:pl-6 {
+    padding-left: 1.5rem;
+  }
+  .lg\:text-left {
+    text-align: left;
+  }
+  .lg\:text-\[56px\] {
+    font-size: 56px;
+  }
+  .lg\:leading-\[1\.15\] {
+    line-height: 1.15;
+  }
+  .lg\:shadow-none {
+    --tw-shadow: 0 0 #0000;
+    --tw-shadow-colored: 0 0 #0000;
+    box-shadow:
+      var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000),
+      var(--tw-shadow);
+  }
+}
+
+/* At narrow widths avoid folder card clipping; retain the reference's two-row layout. */
+@media (max-width: 380px) {
+  .ifs-stage {
+    --cw: clamp(100px, 35vw, 125px);
+    --gap: 12px;
+  }
+}
+
+/* The compact four-metric grid remains two columns on phone and tablet. */
+@media (min-width: 1024px) {
+  .hero-about {
+    padding: 8.25rem 0 5rem;
+  }
+  .hero-about-layout {
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+  .hero-about-intro {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+@media (max-width: 1023px) {
+  .hero-about-copy {
+    width: min(100%, 35rem);
+    margin-inline: auto;
+  }
+  .hero-about-cta {
+    justify-content: center;
+  }
+  .hero-about-layout {
+    gap: 3rem;
+  }
+   .hero-about-layout > div:first-child {
+        order: 2;
+    }
+
+    .hero-about-layout > div:nth-child(2) {
+        order: 1;
+    }
+  .about-page-hero {
+    padding: 7.75rem 0 4.25rem;
+  }
+  .about-page-copy {
+    padding-top: 2rem;
+  }
+}
+@media (max-width: 479px) {
+  .hero-about {
+    padding: 6.5rem 0 3.25rem;
+  }
+  .hero-about-intro {
+    margin-bottom: 1.2rem;
+  }
+  .hero-about-stats {
+    gap: 0.65rem;
+  }
+  .hero-about-stat {
+    padding: 0.75rem 0.65rem;
+    min-height: 5.8rem;
+  }
+  .hero-about-stat-label {
+    font-size: 0.75rem;
+  }
+  .hero-about-layout {
+    gap: 2rem;
+  }
+  .about-page-hero {
+    padding: 6.7rem 0 3.75rem;
+  }
+}

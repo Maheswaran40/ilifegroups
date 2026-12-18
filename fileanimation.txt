@@ -1,0 +1,148 @@
+ <!-- file animation start -->
+          <!-- <div class="ifs-stage">
+            <div class="ifs-rig">
+              <div class="ifs-folder">
+                <div class="ifs-back"></div>
+                <div class="ifs-paper ifs-paper-one"></div>
+                <div class="ifs-paper ifs-paper-two"></div>
+                <button
+                  type="button"
+                  class="ifs-cover"
+                  aria-label="Open folder"
+                  aria-expanded="false"
+                >
+                  <span class="ifs-cover-face"
+                    ><span class="ifs-paperclip"></span
+                    ><span class="ifs-cover-title"
+                      >ILIFE TEAMS<small
+                        >OUR BUSINESS ECOSYSTEM<br />INNOVATION ·
+                        CREATIVITY</small
+                      ></span
+                    ><span class="ifs-cover-footer"
+                      >EST. DIGITAL EXCELLENCE <b>ILIFE</b></span
+                    ></span
+                  >
+                </button>
+                <div class="ifs-spine"></div>
+                <div class="ifs-clip" aria-hidden="true">
+                  <svg viewbox="0 0 110 64">
+                    <defs>
+                      <lineargradient id="ifs-metal">
+                        <stop stop-color="#82949b"></stop>
+                        <stop offset=".45" stop-color="#f4ffff"></stop>
+                        <stop offset="1" stop-color="#82949b"></stop>
+                      </lineargradient>
+                    </defs>
+                    <path
+                      d="M78 15 C55 20 40 27 25 23 A9 9 0 1 0 25 41 C40 37 55 44 78 49"
+                      fill="none"
+                      stroke="url(#ifs-metal)"
+                      stroke-width="3"
+                    ></path>
+                    <rect
+                      x="75"
+                      y="5"
+                      width="32"
+                      height="54"
+                      rx="5"
+                      fill="#161c20"
+                      stroke="#647078"
+                    ></rect>
+                    <path
+                      d="M98 9V55"
+                      stroke="#ffffff55"
+                      stroke-width="3"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="ifs-cards" id="ifs-brand-cards" aria-hidden="true">
+                <a
+                  class="ifs-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabindex="-1"
+                  style="--i: 0; --col: 0; --row: 0; --angle: -3deg"
+                  href="https://ilifetech.in/"
+                  ><div class="ifs-photo">
+                    <span>ILIFE Technologies</span
+                    ><img
+                      src="assets/images/ilifetech-DeDNFNtx.png"
+                      alt="ILIFE Technologies"
+                    />
+                    <div class="ifs-overlay">Visit Website ↗</div>
+                  </div>
+                  <div class="ifs-caption">
+                    <strong>ILIFE Technologies</strong
+                    ><small>Technology &amp; Digital Solutions</small>
+                  </div></a
+                ><a
+                  class="ifs-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabindex="-1"
+                  style="--i: 1; --col: 1; --row: 0; --angle: 2deg"
+                  href="https://ilifeacademy.in/"
+                  ><div class="ifs-photo">
+                    <span>ILIFE Academy</span
+                    ><img
+                      src="assets/images/ilifeacademy-jKFCZNUa.png"
+                      alt="ILIFE Academy"
+                    />
+                    <div class="ifs-overlay">Visit Website ↗</div>
+                  </div>
+                  <div class="ifs-caption">
+                    <strong>ILIFE Academy</strong
+                    ><small>Education &amp; Career Development</small>
+                  </div></a
+                ><a
+                  class="ifs-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabindex="-1"
+                  style="--i: 2; --col: 0; --row: 1; --angle: -2deg"
+                  href="https://epixdesignschool.com/"
+                  ><div class="ifs-photo">
+                    <span>EPIX Design School</span
+                    ><img
+                      src="assets/images/epix-DttE2A8A.png"
+                      alt="EPIX Design School"
+                    />
+                    <div class="ifs-overlay">Visit Website ↗</div>
+                  </div>
+                  <div class="ifs-caption">
+                    <strong>EPIX Design School</strong
+                    ><small>Design &amp; Creative Education</small>
+                  </div></a
+                ><a
+                  class="ifs-card"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabindex="-1"
+                  style="--i: 3; --col: 1; --row: 1; --angle: 3deg"
+                  href="https://masqerp.com/"
+                  ><div class="ifs-photo">
+                    <span>MASQ ERP</span
+                    ><img
+                      src="assets/images/masq-CCFsLrEC.png"
+                      alt="MASQ ERP"
+                    />
+                    <div class="ifs-overlay">Visit Website ↗</div>
+                  </div>
+                  <div class="ifs-caption">
+                    <strong>MASQ ERP</strong
+                    ><small>Enterprise &amp; Business Solutions</small>
+                  </div></a
+                >
+              </div>
+            </div>
+            <button
+              class="ifs-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="ifs-brand-cards"
+            >
+              <i></i>DISCOVER OUR BRANDS
+            </button>
+          </div> -->
+          <!-- file animation end -->
